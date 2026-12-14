@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 40" fill="none">
+  <rect x="2" y="4" width="32" height="32" stroke="#171717" stroke-width="2.2" />
+  <path d="M8 21L18 11L28 21" stroke="#171717" stroke-width="2.2" stroke-linecap="square" />
+  <path d="M11 21V30H25V21" stroke="#171717" stroke-width="2.2" stroke-linecap="square" />
+  <line x1="14" y1="24" x2="22" y2="24" stroke="#171717" stroke-width="2.2" />
+  <text x="46" y="21" fill="#171717" font-family="Georgia, serif" font-size="15" font-weight="700" letter-spacing="1.5">ATELIER BUILD</text>
+  <text x="46" y="33" fill="#525252" font-family="Arial, sans-serif" font-size="8" font-weight="600" letter-spacing="2.4">TURNKEY RESIDENCES</text>
+</svg>
